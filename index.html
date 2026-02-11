@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NusaProject - Realtime Chat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="cyberpunk-bg">
+        <div class="grid-overlay"></div>
+        <div class="neon-lines"></div>
+    </div>
+
+    <div class="container landing-page">
+        <div class="glitch-wrapper">
+            <h1 class="glitch" data-text="NUSA-PROJECT">NUSA-PROJECT</h1>
+        </div>
+        
+        <p class="tagline">Peer-to-Peer Encrypted Chat • No Server • No Database</p>
+
+        <div class="card main-card">
+            <div class="card-glow"></div>
+            
+            <div class="input-group">
+                <label for="nickname">
+                    <span class="label-text">Enter Nickname</span>
+                    <span class="label-required">*</span>
+                </label>
+                <input 
+                    type="text" 
+                    id="nickname" 
+                    placeholder="Anonymous_Hacker" 
+                    maxlength="20"
+                    autocomplete="off"
+                >
+                <div class="input-underline"></div>
+            </div>
+
+            <div class="actions">
+                <button class="btn btn-primary" id="createRoomBtn">
+                    <span class="btn-bg"></span>
+                    <span class="btn-text">
+                        <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <path d="M12 5v14M5 12h14" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                        Create Room
+                    </span>
+                </button>
+
+                <div class="divider">
+                    <span>OR</span>
+                </div>
+
+                <div class="input-group">
+                    <label for="roomCode">
+                        <span class="label-text">Room Code</span>
+                    </label>
+                    <input 
+                        type="text" 
+                        id="roomCode" 
+                        placeholder="Enter room code..." 
+                        maxlength="20"
+                        autocomplete="off"
+                    >
+                    <div class="input-underline"></div>
+                </div>
+
+                <button class="btn btn-secondary" id="joinRoomBtn">
+                    <span class="btn-bg"></span>
+                    <span class="btn-text">
+                        <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4M10 17l5-5-5-5M13.8 12H3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        Join Room
+                    </span>
+                </button>
+            </div>
+        </div>
+
+        <div class="info-cards">
+            <div class="info-card">
+                <div class="info-icon">🔒</div>
+                <h3>P2P Encrypted</h3>
+                <p>Direct peer-to-peer connection using WebRTC</p>
+            </div>
+            <div class="info-card">
+                <div class="info-icon">⚡</div>
+                <h3>No Server</h3>
+                <p>No backend, no database, pure frontend</p>
+            </div>
+            <div class="info-card">
+                <div class="info-icon">👻</div>
+                <h3>Anonymous</h3>
+                <p>No login, no email, no tracking</p>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <p>Built with NusaProject</p>
+            <p class="warning">⚠️ Best for small groups (2-8 users) • Messages not stored</p>
+        </footer>
+    </div>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="https://unpkg.com/peerjs@1.5.2/dist/peerjs.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
